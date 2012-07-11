@@ -104,6 +104,22 @@ _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 
 If you already have your dataset in a THREDDS server, you can test if it will work with NcSOS by using the ToolsUI program from the NetCDF-Java library.  You can Webstart the ToolsUI application here: [ToolsUI JNLP Webstart](http://www.unidata.ucar.edu/software/netcdf-java/v4.3/webstart/netCDFtools.jnlp).
 
+Enter your OPeNDAP Data endpoint from THREDDS 
+![OPeNDAP Link](http://i.imgur.com/O3YkY.png)
+
+Into the ToolsUI FeatureTypes / PointFeature tab and press enter:
+![Enter DAP URL into ToolsUI](http://i.imgur.com/EYHQg.png)
+
+If you see a row of data here, you are in good shape so far!
+
+![Working file!](http://i.imgur.com/045z8.png)
+
+![Clicking through rows!](http://i.imgur.com/jTCYE.png)
+
+
+
+
+
 
 
 ## Supported Output Formats
