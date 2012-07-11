@@ -1,5 +1,3 @@
-# NcSOS
-
 NcSOS adds a OGC SOS service to your existing THREDDS server.
 
 _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
