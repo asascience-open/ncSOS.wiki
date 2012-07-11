@@ -3,8 +3,8 @@ NcSOS adds a OGC SOS service to your existing THREDDS server.
 _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 
 ## Installation
-1. Download ncSOS
-2. Extract ncSOS zip into a local directory
+1. Download ncSOS.zip
+2. Extract ncSOS.zip into a local directory
 3. Copy the ncSOS.jar into your $TOMCAT_HOME/webapps/thredds/WEB-INF/lib directory.
 4. Copy the sos-servlet.xml configuration file into the $TOMCAT_HOME/webapps/thredds/WEB-INF directory.
 5. Add two new servlet mappings to your $TOMCAT_HOME/webapps/thredds/WEB-INF/web.xml file:
@@ -99,6 +99,12 @@ _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
         <td>Many Trajectories with a profile of data (ranging Z) at each point</td>
     </tr>
 </table>
+
+### Will my dataset work?
+
+If you already have your dataset in a THREDDS server, you can test if it will work with NcSOS by using the ToolsUI program from the NetCDF-Java library.  You can Webstart the ToolsUI application here: [ToolsUI JNLP Webstart](http://www.unidata.ucar.edu/software/netcdf-java/v4.3/webstart/netCDFtools.jnlp).
+
+
 
 ## Supported Output Formats
 * OOSTethys SWE ("text/xml; subtype='om/1.0.0'")
