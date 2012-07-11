@@ -32,6 +32,74 @@ _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 
 ## Supported Datasets
 
+<table>
+    <tr>
+        <th>CF-1.6</th>
+        <th>NetCDF-Java</th>
+        <th>NcSOS Offering</th>
+    </tr>
+    <tr>
+        <td>Point</td>
+        <td>PointFeature</td>
+        <td>Point</td>
+    </tr>
+    <tr>
+        <td>Point</td>
+        <td>PointFeatureCollection</td>
+        <td>Many Points</td>
+    </tr>
+    <tr>
+        <td>Profile</td>
+        <td>ProfileFeature</td>
+        <td>Profile</td>
+    </tr>
+    <tr>
+        <td>Profile</td>
+        <td>ProfileFeatureCollection</td>
+        <td>Many Profiles</td>
+    </tr>
+    <tr>
+        <td>Timeseries</td>
+        <td>StationTimeSeriesFeature</td>
+        <td>Timeseries</td>
+    </tr>
+    <tr>
+        <td>Timeseries</td>
+        <td>StationTimeSeriesFeatureCollection</td>
+        <td>Many Timeseries</td>
+    </tr>
+    <tr>
+        <td>TimeseriesProfile</td>
+        <td>StationProfileFeature</td>
+        <td>TimeseriesProfile</td>
+    </tr>
+    <tr>
+        <td>TimeseriesProfile</td>
+        <td>StationProfileFeatureCollection</td>
+        <td>Many TimeseriesProfiles</td>
+    </tr>
+    <tr>
+        <td>Trajectory</td>
+        <td>TrajectoryFeature</td>
+        <td>Trajectory</td>
+    </tr>
+    <tr>
+        <td>Trajectory</td>
+        <td>TrajectoryFeatureCollection</td>
+        <td>Many Trajectories</td>
+    </tr>
+    <tr>
+        <td>TrajectoryProfile</td>
+        <td>SectionFeature</td>
+        <td>Trajectory with a profile of data (ranging Z) at each point</td>
+    </tr>
+    <tr>
+        <td>TrajectoryProfile</td>
+        <td>SectionFeatureCollection</td>
+        <td>Many Trajectories with a profile of data (ranging Z) at each point</td>
+    </tr>
+</table>
+
 ## Supported Output Formats
 * OOSTethys SWE ("text/xml; subtype='om/1.0.0'")
 * IOOS SWE (WIP) (?)
