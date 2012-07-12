@@ -176,6 +176,6 @@ If you see a row of data here, you are in good shape so far!
 # Function Diagram
 * [Function Diagram](https://github.com/asascience-open/ncSOS/wiki/Function-Diagram)
 
-# Setup for Working with ncSOS
+# Setup for Developing ncSOS
 * [Maven Installation/Use](http://github.com/asascience-open/ncSOS/wiki/Maven)
 <br /><br /><br />
