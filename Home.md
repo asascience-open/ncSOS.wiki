@@ -32,11 +32,15 @@ _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 
 ## Supported Datasets
 
+NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using the [NetCDF-Java library](http://www.unidata.ucar.edu/software/netcdf-java/documentation.htm).  A mapping from [CF-1.6 Discrete Sampling Geometries](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/cf-conventions.html#discrete-sampling-geometries) to [NetCDF-Java Point Feature Types](http://www.unidata.ucar.edu/software/netcdf-java/reference/FeatureDatasets/PointFeatures.html) to NcSOS offerings is below.
+
+**Note: NetCDF-Java version 4.3 and above support the Point Feature Types and are a requirement for using NcSOS.**
+
 <table>
     <tr>
         <th>CF-1.6</th>
         <th>NetCDF-Java</th>
-        <th>NcSOS Offering</th>
+        <th>What NcSOS Offers</th>
     </tr>
     <tr>
         <td>Point</td>
@@ -101,6 +105,8 @@ _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 </table>
 
 ### Will my dataset work?
+
+
 
 If you already have your dataset in a THREDDS server, you can test if it will work with NcSOS by using the ToolsUI program from the NetCDF-Java library.  You can Webstart the ToolsUI application here: [ToolsUI JNLP Webstart](http://www.unidata.ucar.edu/software/netcdf-java/v4.3/webstart/netCDFtools.jnlp).
 
