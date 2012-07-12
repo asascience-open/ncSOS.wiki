@@ -2,7 +2,7 @@ NcSOS adds a OGC SOS service to your existing THREDDS server.
 
 _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 
-## Installation
+# Installation
 1. Download ncSOS.zip
 2. Extract ncSOS.zip into a local directory
 3. Copy the ncSOS.jar into your $TOMCAT_HOME/webapps/thredds/WEB-INF/lib directory.
@@ -30,7 +30,7 @@ _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 7. Restart the web application server.
 
 
-## Supported Datasets
+# Supported Datasets
 
 NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using the [NetCDF-Java library](http://www.unidata.ucar.edu/software/netcdf-java/documentation.htm).  A mapping from [CF-1.6 Discrete Sampling Geometries](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/cf-conventions.html#discrete-sampling-geometries) to [NetCDF-Java Point Feature Types](http://www.unidata.ucar.edu/software/netcdf-java/reference/FeatureDatasets/PointFeatures.html) to NcSOS offerings is below.
 
@@ -105,12 +105,46 @@ NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using t
 </table>
 
 
-### Compatible Templates
+## Compatible Templates
 
-Working NetCDF templates for all types of the CF-1.6 Discrete Sampling Geometries are available for reference when creating files for NcSOS to serve.
+Working NetCDF templates for all types of the CF-1.6 Discrete Sampling Geometries are available for reference when creating files for NcSOS to serve.  Each of these templates aligns with a corresponding CF-1.6 example.  Each template folder has a description of the type of data used in each file and when to use such an encoding.
 
+### [CF-1.6 Point](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/cf-conventions.html#idp8294224)
+One or more parameters measured at a point in time and space.
 
-### Will my dataset work?
+**Example:**  You went out on a boat one day and measured a few parameters.  Some unrelated time in the future, you went out to a completely different point and measured a few parameters.  The measurements have nothing in common.  This could be represented as a CF-1.6 Point dataset containing two points.
+
+**Templates:** https://github.com/asascience-open/CFPointConventions/tree/master/point
+
+### [CF-1.6 TimeSeries](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/cf-conventions.html#time-series-data)
+One or more parameters measured at a point space with varying time.
+
+**Example:**  Two wind sensors measuring wind speed and wing gust every 6 minutes for a year.  The sensors did not move from their geographic location during the year.  This could be represented as a CF-1.6 Timeseries dataset containing two 'stations'.
+
+**Templates:** https://github.com/asascience-open/CFPointConventions/tree/master/timeSeries
+
+### [CF-1.6 TimeSeriesProfile](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/cf-conventions.html#idp8405568)
+A set of data points along a vertical line.
+
+**Example:** The timeseries produced from bottom mounted ADCP.
+
+**Templates:** https://github.com/asascience-open/CFPointConventions/tree/master/timeSeriesProfile
+
+### [CF-1.6 Trajectory](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/cf-conventions.html#idp8377728)
+A set of data points along a 1D curve in time and space.
+
+**Example:** A glider moving through the water column in the x,y, and z dimentions, and taking readings at its location.
+
+**Templates:** https://github.com/asascience-open/CFPointConventions/tree/master/trajectory
+
+### [CF-1.6 TrajectoryProfile](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/cf-conventions.html#idp8438928)
+Profiles taken along a trajectory.
+
+**Example:** A glider moving through the water column in the x,y, and z dimentions, making water column profiles as it moves.
+
+**Templates:** https://github.com/asascience-open/CFPointConventions/tree/master/trajectoryProfile
+
+## Will my dataset work?
 
 If you already have your dataset in a THREDDS server, you can test if it will work with NcSOS by using the ToolsUI program from the NetCDF-Java library.  You can Webstart the ToolsUI application here: [ToolsUI JNLP Webstart](http://www.unidata.ucar.edu/software/netcdf-java/v4.3/webstart/netCDFtools.jnlp).
 
@@ -132,9 +166,9 @@ If you see a row of data here, you are in good shape so far!
 
 
 
-## Supported Output Formats
+# Supported Output Formats
 * OOSTethys SWE ("text/xml; subtype='om/1.0.0'")
 * IOOS SWE (WIP) (?)
 
-## Function Diagram
+# Function Diagram
 * [Function Diagram](https://github.com/asascience-open/ncSOS/wiki/Function-Diagram)
