@@ -22,19 +22,20 @@
 ## <a name="installation" />Installation
 ### <a name="installation.maven" />Steps for Maven installation: <br />
 
-1. <a href=http://maven.apache.org/download.html>Download Maven</a> <br />
-2. <a href=http://maven.apache.org/download.html#Installation>Maven Installation Instructions</a>
+1. [Download Maven](http://maven.apache.org/download.html)
+2. [Installation Instructions](http://maven.apache.org/download.html)<a href=http://maven.apache.org/download.html#Installation>Maven </a>
 
 ### <a name="installation.libs" />Installing external, un-hosted libraries
 To include any external libraries that are not hosted by a maven repo, use the following command:
-
-> `mvn install:install-file`<br />
->  `-Dfile=\<path-to-file\>`<br />
->  `-DgroupId=\<group-id\>`<br />
->  `-DartifactId=\<artifact-id\>`<br />
->  `-Dversion=\<version\>`<br />
->  `-Dpackaging=\<packaging\>`<br />
->  `-DgeneratePom=true`
+    ```bash
+    mvn install:install-file
+      -Dfile=<path-to-file>
+      -DgroupId=<group-id>
+      -DartifactId=<artifact-id>
+      -Dversion=<version>
+      -Dpackaging=<packaging>
+      -DgeneratePom=true
+    ```
 
 Where:
 * \<path-to-file\> the path to the file to load
@@ -59,18 +60,20 @@ As is implied, this will skip all of the sos tests and go directly to building a
 ### <a name="testing.configuration" />Configuration
 To test the ncSOS package, you can use the maven testing utilizing junit. Before running tests you'll need to edit the tests_config.xml file (found in the resources folder) and make sure that the paths in the xml are pointing to the correct places.
 
-Below is the contents of the tests_config.xml: <br />
-`<testConfiguration>` <br />
-&nbsp;&nbsp;`<getCaps>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`<outputBase>C:/Users/scowan/Projects/maven/ncSOS/src/test/java/com/asascience/ncSOS/getCaps/output/</outputBase>`<br />
-&nbsp;&nbsp;&nbsp;&nbsp;`<tomcatLocation>C:/apache_tomcat/apache-tomcat-7.0.27/</tomcatLocation>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`<projectDir>C:/Users/scowan/Projects/maven/ncSOS/</projectDir>` <br />
-&nbsp;&nbsp;`</getCaps>` <br />
-<br />
-&nbsp;&nbsp;`<getObs>`<br />
-&nbsp;&nbsp;&nbsp;&nbsp;`<outputBase>C:/Users/scowan/Projects/maven/ncSOS/src/test/java/com/asascience/ncSOS/getObs/output/</outputBase>` <br />
-&nbsp;&nbsp;`</getObs>` <br />
-`</testConfiguration>`
+Below is the contents of the tests_config.xml:
+    ```xml
+    <testConfiguration>
+        <getCaps>
+            <outputBase>C:/Users/scowan/Projects/maven/ncSOS/src/test/java/com/asascience/ncSOS/getCaps/output/</outputBase>
+            <tomcatLocation>C:/apache_tomcat/apache-tomcat-7.0.27/</tomcatLocation>
+            <projectDir>C:/Users/scowan/Projects/maven/ncSOS/</projectDir>
+        </getCaps>
+
+        <getObs>
+            <outputBase>C:/Users/scowan/Projects/maven/ncSOS/src/test/java/com/asascience/ncSOS/getObs/output/</outputBase>
+        </getObs>
+    </testConfiguration>
+    ```
 
 \<getCaps\> contains all of the file structure for running SOSgetCapsTest.java <br />
 \<getObs\> contains all of the file structure for running SOSgetObsTest.java <br />
@@ -78,7 +81,7 @@ Below is the contents of the tests_config.xml: <br />
 \<tomcatLocation\> details the location of the local tomcat installation <br />
 \<projectDir\> is the location where the ncSOS project resides
 
-<b>Note:</b> Each of the file paths have a trailing directory slash, this is expected in the tests and they will fail without it.
+**Note:** Each of the file paths have a trailing directory slash, this is expected in the tests and they will fail without it.
 
 ### <a name="testing.running" />Running Tests
 To run the tests you can run the Maven command below
@@ -101,10 +104,10 @@ In addition to the output of the tests, surefire creates reports in the `/target
 
 ### <a name="deploying.sonatype" />Deploying To Sonatype
 
-<table>
-<tr><td><b>Note:<\b> You must have a valid Sonatype JIRA account in order to deploy to the Sonatype repo (see <a href=https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-2.Signup>here</a>) <br />
-You must also edit your Maven settings.xml as detailed <a href=https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-7a.1.POMandsettingsconfig>here<\a></td></tr>
-</table>
+> **Note: You must have a valid Sonatype JIRA account in order to deploy to the Sonatype repo: https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-2.Signup**
+
+> **You must also edit your Maven settings.xml as detailed here: https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-7a.1.POMandsettingsconfig**
+
 
 ncSOS's pom is setup to be a child of the sonatype oss pom. This ensures that when deployed, ncSOS will be uploaded to the sonatype servers as a snapshot (or staged for release).
 
@@ -113,32 +116,34 @@ To deploy ncSOS to sonatype use the following Maven instruction:
 `mvn clean deploy`
 
 By default, 'deploy' will upload the project to the server to be staged for release. If you want to upload a snapshot of the project you need to edit the version of the project in pom.xml:
-
-`<version>0.1a</version>`
+    ```xml
+    <version>0.1a</version>
+    ```
 
 By adding a `-SNAPSHOT` to the version string, sonatype will treat the upload as such and will put it in the snapshot repo. The above, as a snapshot, would look:
-
-`<version>0.1a-SNAPSHOT</version>`
+    ```xml
+    <version>0.1a-SNAPSHOT</version>
+    ```
 
 ## <a name="documentation" />Documentation
 
 ### <a name="documentation.javadoc" />Generating Javadocs
 
 Generating javadocs with maven is straightforward. Make sure that the pom.xml has the following set of tags defined:
-
-`<reporting>` <br />
-&nbsp;&nbsp;`<plugins>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`<plugin>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<groupId>org.apache.maven.plugins</groupId>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<artifactId>maven-javadoc-plugin</artifactId>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<version>2.4</version>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<configuration>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<aggregate>true</aggregate>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<quiet>true</quiet>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`</configuration>` <br />
-&nbsp;&nbsp;&nbsp;&nbsp;`</plugin>` <br />
-&nbsp;&nbsp;`</plugins>` <br />
-`</reporting>` <br />
+    ```xml
+    <reporting>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <version>2.4</version>
+                <configuration>
+                    <aggregate>true</aggregate>
+                    <quiet>true</quiet>
+                </configuration> 
+            </plugin>
+        </plugins>
+    </reporting>
+    ```
 
 With the preceeding in place then simply run `mvn javadoc:javadoc` to generate the javadocs for the project. (It is recommended you 'clean' before generating the javadocs).
-
