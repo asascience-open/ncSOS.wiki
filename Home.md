@@ -172,7 +172,7 @@ If you see a row of data here, you are in good shape so far!
 ### OOSTethys SWE ("text/xml; subtype='om/1.0.0'")
 
 #### GetCapabilities
-* **[Grid](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Grid.xml)**
+* **[Grid](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Grid-om1.0.0.xml)**
 * **[Profile](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Profile.xml)**
 * **[Section](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Section.xml)**
 * **[TimeSeries](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-TimeSeries.xml)**
