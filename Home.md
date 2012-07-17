@@ -168,8 +168,16 @@ If you see a row of data here, you are in good shape so far!
 
 
 # Supported Output Formats
-* OOSTethys SWE ("text/xml; subtype='om/1.0.0'")
-* IOOS SWE (WIP) (?)
+
+### OOSTethys SWE ("text/xml; subtype='om/1.0.0'")
+#### GetCapabilities
+#### DescribeSensor
+#### GetObservation
+* **[Profile](link_to_profile)**
+
+
+
+### IOOS SWE (WIP) (?)
 
 # Function Diagram
 * [Function Diagram](https://github.com/asascience-open/ncSOS/wiki/Function-Diagram)
