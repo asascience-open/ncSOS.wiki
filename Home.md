@@ -199,9 +199,6 @@ If you see a row of data here, you are in good shape so far!
 
 ### IOOS SWE (WIP) (?)
 
-# Function Diagram
-* [Function Diagram](https://github.com/asascience-open/ncSOS/wiki/Function-Diagram)
-
 # Setup for Developing ncSOS
 * [Maven Installation/Use](http://github.com/asascience-open/ncSOS/wiki/Maven)
 <br /><br /><br />
