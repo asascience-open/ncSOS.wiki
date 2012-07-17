@@ -4,8 +4,6 @@ _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 
 # Installation
 
-[Maven Installation/Use](http://github.com/asascience-open/ncSOS/wiki/Maven)
-
 1. Download ncSOS.zip
 2. Extract ncSOS.zip into a local directory
 3. Copy the ncSOS.jar into your $TOMCAT_HOME/webapps/thredds/WEB-INF/lib directory.
