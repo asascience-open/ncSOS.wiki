@@ -49,7 +49,7 @@ NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using t
         <td>Point</td>
     </tr>
     <tr>
-        <td>Point</td>
+        <td>Many Points</td>
         <td>PointFeatureCollection</td>
         <td>Many Points</td>
     </tr>
@@ -59,7 +59,7 @@ NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using t
         <td>Profile</td>
     </tr>
     <tr>
-        <td>Profile</td>
+        <td>Many Profiles</td>
         <td>ProfileFeatureCollection</td>
         <td>Many Profiles</td>
     </tr>
@@ -69,7 +69,7 @@ NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using t
         <td>Timeseries</td>
     </tr>
     <tr>
-        <td>Timeseries</td>
+        <td>Many Timeseries</td>
         <td>StationTimeSeriesFeatureCollection</td>
         <td>Many Timeseries</td>
     </tr>
@@ -79,7 +79,7 @@ NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using t
         <td>TimeseriesProfile</td>
     </tr>
     <tr>
-        <td>TimeseriesProfile</td>
+        <td>Many TimeseriesProfiles</td>
         <td>StationProfileFeatureCollection</td>
         <td>Many TimeseriesProfiles</td>
     </tr>
@@ -89,7 +89,7 @@ NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using t
         <td>Trajectory</td>
     </tr>
     <tr>
-        <td>Trajectory</td>
+        <td>Many Trajectories</td>
         <td>TrajectoryFeatureCollection</td>
         <td>Many Trajectories</td>
     </tr>
@@ -99,7 +99,7 @@ NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using t
         <td>Trajectory with a profile of data (ranging Z) at each point</td>
     </tr>
     <tr>
-        <td>TrajectoryProfile</td>
+        <td>Many TrajectoryProfiles</td>
         <td>SectionFeatureCollection</td>
         <td>Many Trajectories with a profile of data (ranging Z) at each point</td>
     </tr>
