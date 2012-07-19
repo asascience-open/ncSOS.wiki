@@ -163,10 +163,6 @@ If you see a row of data here, you are in good shape so far!
 
 
 
-
-
-
-
 # Supported Output Formats
 
 ### OOSTethys SWE ("text/xml; subtype='om/1.0.0'")
@@ -174,30 +170,27 @@ If you see a row of data here, you are in good shape so far!
 #### GetCapabilities
 * **[Grid](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Grid-om1.0.0.xml)**
 * **[Profile](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Profile.xml)**
-* **[Section](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Section.xml)**
 * **[TimeSeries](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-TimeSeries.xml)**
 * **[TimeSeriesProfile](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-TimeSeriesProfile.xml)**
 * **[Trajectory](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Trajectory.xml)**
+* **[TrajectoryProfile (Section)](https://github.com/asascience-open/ncSOS/blob/master/examples/GetCapabilities-Section.xml)**
 
 #### DescribeSensor
 * **[Grid sensorML1.0.1](https://github.com/asascience-open/ncSOS/blob/master/examples/DescribeSensor-Grid-sensorML1.0.1.xml)**
 * **[Profile sensorML1.0.1](https://github.com/asascience-open/ncSOS/blob/master/examples/DescribeSensor-Profile-sensorML1.0.1.xml)**
-* **[Section sensorML1.0.1](https://github.com/asascience-open/ncSOS/blob/master/examples/DescribeSensor-Section-sensorML1.0.1.xml)**
 * **[Sensor sensorML1.0.1](https://github.com/asascience-open/ncSOS/blob/master/examples/DescribeSensor-Sensor-sensorML1.0.1.xml)**
 * **[TimeSeries(Profile) sensorML1.0.1](https://github.com/asascience-open/ncSOS/blob/master/examples/DescribeSensor-TimeSeries-sensorML1.0.1.xml)**
 * **[Trajectory sensorML1.0.1](https://github.com/asascience-open/ncSOS/blob/master/examples/DescribeSensor-Trajectory-sensorML1.0.1.xml)**
+* **[TrajectoryProfile (Section) sensorML1.0.1](https://github.com/asascience-open/ncSOS/blob/master/examples/DescribeSensor-Section-sensorML1.0.1.xml)**
 
 #### GetObservation
 * **[Grid om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-Grid-om1.0.0.xml)**
 * **[Profile om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-Profile-om1.0.0.xml)**
-* **[Section om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-Section-om1.0.0.xml)**
 * **[TimeSeries om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-TimeSeries-om1.0.0.xml)**
 * **[TimeSeriesProfile om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-TimeSeriesProfile-om1.0.0.xml)**
 * **[Trajectory om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-Trajectory-om1.0.0.xml)**
+* **[TrajectoryProfile (Section) om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-Section-om1.0.0.xml)**
 
-
-
-### IOOS SWE (WIP) (?)
 
 # Setup for Developing ncSOS
 * [Maven Installation/Use](http://github.com/asascience-open/ncSOS/wiki/Maven)
