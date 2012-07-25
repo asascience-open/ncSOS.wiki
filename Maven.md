@@ -50,7 +50,7 @@ Where:
 ### <a name="building.thredds" />Building For Thredds
 To build the ncSOS-\<version\>.jar to use in the THREDDS server, you can use the following Maven command:
 
-`mvn clean package -DskipTests=true -Dmaven.skip.tests=true`
+`mvn clean package -DskipTests`
 
 As is implied, this will skip all of the sos tests and go directly to building a new jar. Tests need to be set up (code change) in order to properly run on each individual computer and broken tests will prevent Maven from fully building the target jar. The tests also can take a long time to run (close to 10 minutes), so it is recommended that you run the tests individually from packaging the jar. See below for how to setup the tests to run on a computer.
 
