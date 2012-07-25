@@ -30,6 +30,8 @@ _You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
 
 7. Restart the web application server.
 
+Alternatively, you can download a THREDDS war file that is pre-setup with NcSOS (bypassing the above installation steps) <a href="https://github.com/downloads/asascience-open/ncSOS/thredds.war">here</a>.
+
 
 # Supported Datasets
 
