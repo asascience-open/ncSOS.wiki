@@ -1,6 +1,8 @@
 ##Setup
 
-In the "resources" folder, there is a file that is used to configure the tests and which directories are used during testing. "tests_config.xml" contains a set of directory locations used by the tests for input/output xml locations. They are outlined below:
+In "resources" there is a dataset.zip file which needs to be unzipped into the current directory before testing. This contains the datasets used during ncSOS testing.
+
+Also in the "resources" folder, there is a file that is used to configure the tests and which directories are used during testing. "tests_config.xml" contains a set of directory locations used by the tests for input/output xml locations. They are outlined below:
 
 ```
 <examples>
