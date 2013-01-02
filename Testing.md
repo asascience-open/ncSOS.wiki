@@ -16,7 +16,7 @@ This details where the tests should write their example outs. These are example 
   <projectDir></projectDir>
 </getCaps>
 ```
-These are used for testing the Get Capabilities request in ncSOS. "outputBase" is the location where the test output will be written, "tomcatLocation" is the local directory of an installed apache-tomcat, "projectDir" is the top-most directory of the project.
+These are used for testing the Get Capabilities request in ncSOS. "outputBase" is the location where the test output will be written, "tomcatLocation" is the local directory of an installed apache-tomcat server (used for caching test purposes), "projectDir" is the top-most directory of the project.
 
 ```
 <getObs>
