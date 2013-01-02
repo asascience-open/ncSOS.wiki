@@ -196,4 +196,5 @@ If you see a row of data here, you are in good shape so far!
 
 # Setup for Developing ncSOS
 * [Maven Installation/Use](http://github.com/asascience-open/ncSOS/wiki/Maven)
+* [Testing Setup](http://github.com/asascience-open/ncSOS/wiki/Testing)
 <br /><br /><br />
