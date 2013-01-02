@@ -1,6 +1,4 @@
-*Testing
-
-**Setup
+##Setup
 
 In the "resources" folder, there is a file that is used to configure the tests and which directories are used during testing. "tests_config.xml" contains a set of directory locations used by the tests for input/output xml locations. They are outlined below:
 
