@@ -47,4 +47,4 @@ Used for Describe Sensor request testing in ncSOS. "outputDir", though not spell
   <projectDir></projectDir>
 </describeNetwork>
 ```
-Used for Describe Sensor requests on networks in ncSOS. 0 guess what "outputDir" and "projectDir" are used for.
+Used for Describe Sensor requests on networks in ncSOS. 0 guesses what "outputDir" and "projectDir" are used for.
