@@ -1,10 +1,10 @@
 NcSOS adds a OGC SOS service to your existing THREDDS server.
 
-_You will need a working THREDDS installation of a least **4.3** to run NcSOS_.
+_You will need a working THREDDS installation of a least **4.3.16** to run NcSOS_.
 
 # Installation
 
-1. <a href="https://github.com/downloads/asascience-open/ncSOS/ncSOS-RC1.zip">Download ncSOS.zip (RC1)</a>
+1. <a href="https://github.com/asascience-open/ncSOS/blob/master/jar/ncSOS-4.3.16.zip">Download ncSOS.zip (4.3.16)</a>
 2. Extract ncSOS.zip into a local directory
 3. Copy the ncSOS.jar into your $TOMCAT_HOME/webapps/thredds/WEB-INF/lib directory.
 4. Copy the sos-servlet.xml configuration file into the $TOMCAT_HOME/webapps/thredds/WEB-INF directory.
