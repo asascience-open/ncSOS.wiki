@@ -12,7 +12,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;a. <a href="#testing.configuration">Configuration</a> <br />
 &nbsp;&nbsp;&nbsp;&nbsp;b. <a href="#testing.running">Running</a> <br />
 4. <a href="#deploying">Deploying</a> <br />
-&nbsp;&nbsp;&nbsp;&nbsp;b. <a href="#deploying.sonatype">Deploying For Sonatype</a> <br />
+&nbsp;&nbsp;&nbsp;&nbsp;a. <a href="#deploying.sonatype">Deploying For Sonatype</a> <br />
+&nbsp;&nbsp;&nbsp;&nbsp;b. <a href="#deploying.sonatype2">Deploying For Internal Sonatype</a> <br />
 5. <a href="#documentation">Documentation</a> <br />
 &nbsp;&nbsp;&nbsp;&nbsp;b. <a href="#documentation.javadoc">Creating Javadocs</a> <br />
 </td>
@@ -101,6 +102,41 @@ By adding a `-SNAPSHOT` to the version string, sonatype will treat the upload as
     ```xml
     <version>0.1a-SNAPSHOT</version>
     ```
+
+### <a name="deploying.sonatype2" />Deploying To Internal Sonatype
+
+To configure a Maven project to publish artifacts to Nexus, you'll need to add a distributionManagement element to your project's pom.xml.    Here's an example of a distributionManagement element that contains the appropriate configuration to deploy snapshots and releases to a server running on your.server.com port 8081:
+
+    ```xml
+<distributionManagement>
+  <repository>
+     <id>deployment</id>
+     <name>Internal Releases</name>
+     <url>http://your.server.com:8081/nexus/content/repositories/releases/</url>
+  </repository>
+  <snapshotRepository>
+     <id>deployment</id>
+     <name>Internal Releases</name>
+     <url>http://your.server.com:8081/nexus/content/repositories/snapshots/</url>
+  </snapshotRepository>
+</distributionManagement>
+    ```
+
+If your Nexus server requires authentication, you will also need to place your credentials in ~/.m2/settings.xml in a servers element.  Here's a sample servers element using the default username and password for the deployment user:
+
+    ```xml
+<servers>
+  <server>
+    <id>deployment</id>
+    <username>deployment</username>
+    <password>deployment123</password>
+  </server>
+</servers>
+    ```
+Once you've configured your project's pom.xml and your Maven Settings, you can deploy your project with "mvn deploy" which will execute the build up to the deploy phase.   When you run a deploy with a project that has a snapshot version, Maven will deploy to the repository defined in snapshotRepository, and when you run a build with a project that has a release version it will deploy to the repository defined in the repository element.
+
+
+
 
 ## <a name="documentation" />Documentation
 
