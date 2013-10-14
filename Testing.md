@@ -4,6 +4,7 @@ In "resources" there is a dataset.zip file which needs to be unzipped into the c
 
 Also in the "resources" folder, there is a file that is used to configure the tests and which directories are used during testing. "tests_config.xml" contains a set of directory locations used by the tests for input/output xml locations. They are outlined below:
 
+ProjectDirectory should be ```.\``` referencing the ncsos project directory. Tomcat location should reference the users tomcat location directory e.g ```<tomcatLocation>C:\Program Files\Apache Software Foundation\Apache Tomcat 7.0.11\</tomcatLocation>```
 ```
 <testConfiguration>
   <outputDirectory>test-out folder</outputDirectory>
