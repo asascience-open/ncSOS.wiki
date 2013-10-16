@@ -12,8 +12,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;a. <a href="#testing.configuration">Configuration</a> <br />
 &nbsp;&nbsp;&nbsp;&nbsp;b. <a href="#testing.running">Running</a> <br />
 4. <a href="#deploying">Deploying</a> <br />
-&nbsp;&nbsp;&nbsp;&nbsp;a. <a href="#deploying.sonatype">Deploying For Sonatype</a> <br />
-&nbsp;&nbsp;&nbsp;&nbsp;b. <a href="#deploying.sonatype2">Deploying For Internal Sonatype</a> <br />
 5. <a href="#documentation">Documentation</a> <br />
 &nbsp;&nbsp;&nbsp;&nbsp;b. <a href="#documentation.javadoc">Creating Javadocs</a> <br />
 </td>
