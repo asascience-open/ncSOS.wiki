@@ -22,3 +22,8 @@ The elements are pretty self-explanatory.
 * outputDirectory is where the test suite will print out the test responses in xml format.
 * tomcatLocation is where tomcat is installed locally.
 * projectDirectory is where the pom.xml for the ncsos project is location.
+
+##SOS Templates
+
+ncSOS uses a number of templates to generate an XML response. 
+Templates can be found in the ```ncSOS\resources\templates``` project directory. Templates typically contain the main xml outline (major nodes) for each request type, the system will then go through and populate nodes based on the request response. The template approach allows some flexibility when handling different output formats.
