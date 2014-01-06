@@ -1,7 +1,14 @@
 NcSOS adds a OGC SOS service to your existing THREDDS server.
 
+#Table of Contents  
+[Quick Links](#intro)  
+[Installation](#install)  
+[Supported Datasets](#datasets)  
+[Setup for Developers](#developers)  
+
 _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS_.
 
+<a name="links"/>
 # Quick Links
 1. *Mailing list*: https://groups.google.com/forum/#!forum/ncsos
 2. *Documentation wiki*: https://github.com/asascience-open/ncSOS/wiki
@@ -9,6 +16,7 @@ _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS
 4. *Issues and Ideas*: https://github.com/asascience-open/ncSOS/issues?state=open
 5. *Get source/installers*: https://github.com/asascience-open/ncSOS/releases
 
+<a name="install"/>
 # Installation
 
 1. <a href="https://github.com/asascience-open/ncSOS/blob/master/jar/ncSOS-RC7-SNAPSHOT.zip">Download ncSOS.zip (RC7-SNAPSHOT)</a>
@@ -39,7 +47,7 @@ _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS
 
 Alternatively, you can download a THREDDS war file that is pre-setup with NcSOS (bypassing the above installation steps) <a href="https://github.com/downloads/asascience-open/ncSOS/thredds.war">here</a>.
 
-# Configuring THREDDS 
+
 ## Aggregation of netCDF Datasets
 
 _See the [known issues](https://github.com/asascience-open/ncSOS#known-issues) for a note on NCML aggregation problems._
@@ -69,6 +77,8 @@ A simple example aggregation, using a simple union can be seen below. The exampl
 
 
 3) With the NCML file generated we just need to add it to the THREDDS catalog, this can be done the same as any other netcdf dataset.
+
+<a name="datasets"/>
 # Supported Datasets
 
 NcSOS works with datasets that can be loaded as an ANY_POINT FeatureType using the [NetCDF-Java library](http://www.unidata.ucar.edu/software/netcdf-java/documentation.htm).  A mapping from [CF-1.6 Discrete Sampling Geometries](http://cf-pcmdi.llnl.gov/documents/cf-conventions/1.6/cf-conventions.html#discrete-sampling-geometries) to [NetCDF-Java Point Feature Types](http://www.unidata.ucar.edu/software/netcdf-java/reference/FeatureDatasets/PointFeatures.html) to NcSOS offerings is below.
@@ -229,7 +239,7 @@ If you see a row of data here, you are in good shape so far!
 * **[Trajectory om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-Trajectory-om1.0.0.xml)**
 * **[TrajectoryProfile (Section) om1.0.0](https://github.com/asascience-open/ncSOS/blob/master/examples/GetObservation-Section-om1.0.0.xml)**
 
-
+<a name="developers"/>
 # Setup for Developing ncSOS
 * [Maven Installation/Use](http://github.com/asascience-open/ncSOS/wiki/Maven)
 * [Testing Setup](http://github.com/asascience-open/ncSOS/wiki/Testing)
