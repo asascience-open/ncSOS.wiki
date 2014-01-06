@@ -5,9 +5,9 @@ _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS
 # Quick Links
 1. *Mailing list*: https://groups.google.com/forum/#!forum/ncsos
 2. *Documentation wiki*: https://github.com/asascience-open/ncSOS/wiki
-3. *Source repository*: 
-4. *Issues and Ideas*: 
-5. *Get source/installers*: 
+3. *Source repository*: https://github.com/asascience-open/ncSOS/
+4. *Issues and Ideas*: https://github.com/asascience-open/ncSOS/issues?state=open
+5. *Get source/installers*: https://github.com/asascience-open/ncSOS/releases
 
 # Installation
 
