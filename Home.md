@@ -42,7 +42,7 @@ Alternatively, you can download a THREDDS war file that is pre-setup with NcSOS 
 # Configuring THREDDS 
 ## Aggregation of netCDF Datasets
 
-see the known issues section for a note on NCML aggregation...
+_See the [known issues](https://github.com/asascience-open/ncSOS#known-issues) for a note on NCML aggregation problems._
 
 Aggregated netcdf files can be served through the catalog by using NCML. NcML is an XML representation of netCDF metadata, more information on NCML can be found at the unidata website [here](http://www.unidata.ucar.edu/software/thredds/current/netcdf-java/ncml/). In short NCML aggregation offers a seemless view and data access across multiple netcdf files.
 
