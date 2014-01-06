@@ -2,6 +2,13 @@ NcSOS adds a OGC SOS service to your existing THREDDS server.
 
 _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS_.
 
+# Quick Links
+1. *Mailing list*: https://groups.google.com/forum/#!forum/ncsos
+2. *Documentation wiki*: https://github.com/asascience-open/ncSOS/wiki
+3. *Source repository*: 
+4. *Issues and Ideas*: 
+5. *Get source/installers*: 
+
 # Installation
 
 1. <a href="https://github.com/asascience-open/ncSOS/blob/master/jar/ncSOS-RC7-SNAPSHOT.zip">Download ncSOS.zip (RC7-SNAPSHOT)</a>
