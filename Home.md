@@ -12,10 +12,10 @@ _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS
 # Installation
 
 1. <a href="https://github.com/asascience-open/ncSOS/blob/master/jar/ncSOS-RC7-SNAPSHOT.zip">Download ncSOS.zip (RC7-SNAPSHOT)</a>
-2. Extract ncSOS.zip into a local directory
-3. Copy the ncSOS.jar into your $TOMCAT_HOME/webapps/thredds/WEB-INF/lib directory.
-4. Copy the sos-servlet.xml configuration file into the $TOMCAT_HOME/webapps/thredds/WEB-INF directory.
-5. Add two new servlet mappings to your $TOMCAT_HOME/webapps/thredds/WEB-INF/web.xml file:
+2. Extract `ncSOS.zip` into a local directory
+3. Copy the `ncSOS.jar` into your `$TOMCAT_HOME/webapps/thredds/WEB-INF/lib` directory.
+4. Copy the `sos-servlet.xml` configuration file into the `$TOMCAT_HOME/webapps/thredds/WEB-INF` directory.
+5. Add two new servlet mappings to your `$TOMCAT_HOME/webapps/thredds/WEB-INF/web.xml` file:
     ```xml
     <servlet>
         <servlet-name>sos</servlet-name>
