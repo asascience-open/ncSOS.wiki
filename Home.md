@@ -5,6 +5,7 @@ NcSOS adds a OGC SOS service to your existing THREDDS server.
 [Installation](#install)  
 [Supported Datasets](#datasets)  
 [Setup for Developers](#developers)  
+[Development Roadmap](#roadmap)  
 
 _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS_.
 
@@ -243,4 +244,28 @@ If you see a row of data here, you are in good shape so far!
 # Setup for Developing ncSOS
 * [Maven Installation/Use](http://github.com/asascience-open/ncSOS/wiki/Maven)
 * [Testing Setup](http://github.com/asascience-open/ncSOS/wiki/Testing)
+
+<a name="roadmap"/>
+# Development Roadmap  
+## Current (RC7)
+* IOOS [Milestone 1.0](https://code.google.com/p/ioostech/source/browse/#svn/trunk/templates/Milestone1.0) SWE output for [GetCapabilities](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/OM-GetObservation.xml), DescribeSensor ([Network](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SML-DescribeSensor-Network.xml), [Station](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SML-DescribeSensor-Station.xml)), and GetObservation (TimeSeries, TimeSeriesProfile).
+
+## 1.0
+* Better testing and documentation
+* Integration with THREDDS 4.4.1
+* Verification of side by side 52North and ncSOS deployments.
+
+## 1.1
+* Add GetObservation Trajectory and TrajectoryProfile responses (IOOS SWE Milestone 1.0)
+* Add SensorML response for individual sensors 
+* Crosswalk SensorML generation with the "platform" variable concepts in the US NODC [netCDF templates](http://www.nodc.noaa.gov/data/formats/netcdf/#templatesexamples).
+* Add csv output format
+  
+## 2.0
+* 
+
+## Future 
+* Add kml output format
+* Add geojson output format
+* Support for HDF5/netCDF4 hierarchical data sets using groups
 
