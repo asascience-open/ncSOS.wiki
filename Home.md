@@ -282,6 +282,7 @@ All SWE output templates are wrapped in an [O&M 1.0 wrapper](https://code.google
 * 
 
 ## Future 
+* Support for SOS, SWE, SensorML, and O&M 2.0
 * Add kml output format
 * Add geojson output format
 * Support for HDF5/netCDF4 hierarchical data sets using groups
