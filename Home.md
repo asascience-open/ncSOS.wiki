@@ -213,6 +213,22 @@ If you see a row of data here, you are in good shape so far!
 
 
 # Supported Output Formats
+### IOOS SWE 
+
+#### GetCapabilities
+* **[All](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SOS-GetCapabilities.xml)**
+
+#### DescribeSensor
+* **[Network sensorML1.0.1](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SML-DescribeSensor-Network.xml)**
+* **[Station sensorML1.0.1](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SML-DescribeSensor-Station.xml)**
+
+
+#### GetObservation
+All SWE output templates are wrapped in an [O&M 1.0 wrapper](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/OM-GetObservation.xml)
+* **[TimeSeries om1.0.0](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SWE-MultiStation-TimeSeries.xml)**
+* **[TimeSeries om1.0.0 with quality flags](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SWE-MultiStation-TimeSeries_QC.xml)
+* **[TimeSeriesProfile om1.0.0, single station](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SWE-SingleStation-TimeSeriesProfile.xml)**
+* **[TimeSeriesProfile om1.0.0, single station, with quality flags](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SWE-SingleStation-TimeSeriesProfile_QC.xml)*** **Profile om1.0.0** is a degenerate case of TimeSeriesProfile with only one time step
 
 ### OOSTethys SWE ("text/xml; subtype='om/1.0.0'")
 
