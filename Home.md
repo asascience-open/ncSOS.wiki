@@ -264,7 +264,7 @@ All SWE output templates are wrapped in an [O&M 1.0 wrapper](https://code.google
 
 <a name="roadmap"/>
 # Development Roadmap  
-## Current (RC7)
+## Current (RC8)
 * IOOS [Milestone 1.0](https://code.google.com/p/ioostech/source/browse/#svn/trunk/templates/Milestone1.0) SWE output for [GetCapabilities](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/OM-GetObservation.xml), DescribeSensor ([Network](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SML-DescribeSensor-Network.xml), [Station](https://code.google.com/p/ioostech/source/browse/trunk/templates/Milestone1.0/SML-DescribeSensor-Station.xml)), and GetObservation (TimeSeries, TimeSeriesProfile).
 
 ## 1.0
