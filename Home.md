@@ -7,7 +7,7 @@ NcSOS adds a OGC SOS service to your existing THREDDS server.
 [Setup for Developers](#developers)  
 [Development Roadmap](#roadmap)  
 
-_You will need a working THREDDS installation of a least **4.3.16** to run NcSOS_.
+_You will need a working THREDDS installation of a least **4.3.16** to run NcSOS.  More specific or recent THREDDS dependencies will be described in the [release notes](https://github.com/asascience-open/ncSOS#changelog) or below in the [installation section](#install)._ 
 
 <a name="links"/>
 # Quick Links
@@ -62,10 +62,9 @@ Unidata also offers a Basic NCML tutorial [here](http://www.unidata.ucar.edu/sof
 
 A simple example aggregation, using a simple union can be seen below. The example implemention outlines some of the steps you should take.
 
-1) identify how you are going to aggregate your netcdf data (in this example taken from unidate's NCML aggregation page we are using an aggregation on an existing dimension named "time", this might be a typical approach for the aggregation of time series files.
+1) identify how you are going to aggregate your netcdf data (in this example taken from Unidata's [NCML aggregation page](https://www.unidata.ucar.edu/software/thredds/current/netcdf-java/ncml/v2.2/Aggregation.html#joinExisting) we are using an aggregation on an existing dimension named "time", this might be a typical approach for the aggregation of time series files.
 
-
-2) generate an NCML file using a text editior, something like this...
+2) generate an NCML file using a text editor, something like this...
 
  ```xml
 <netcdf xmlns="http://www.unidata.ucar.edu/namespaces/netcdf/ncml-2.2">
@@ -76,8 +75,7 @@ A simple example aggregation, using a simple union can be seen below. The exampl
 </netcdf>
  ```
  
- In the NCML file we can see the dimension we what to join on ("time"), and the netcdf files we are aggregating together ("jan.nc", "feb.nc"). We could now open this NCML files in something like toolsui (toolsui.jar is a java application available from unidata's website, great for viewing netcdf files)
-
+In the NCML file we can see the dimension we what to join on ("time"), and the netcdf files we are aggregating together ("jan.nc", "feb.nc"). We could now open this NCML files in something like toolsui (toolsui.jar is a java application available from unidata's website, great for viewing netcdf files)
 
 3) With the NCML file generated we just need to add it to the THREDDS catalog, this can be done the same as any other netcdf dataset.
 
