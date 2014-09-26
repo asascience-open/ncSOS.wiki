@@ -11,16 +11,33 @@ _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS
 
 <a name="install"/>
 # Installation
+1. If you are upgrading to a new version of ncSOS then delete the current ncSOS version from the `$TOMCAT_HOME/webapps/thredds/WEB-INF/lib` directory.
+2. If you are upgrading from a version pre RC9 then
+   *  Delete the sos-servlet.xml configuration file from the $TOMCAT_HOME/webapps/thredds/WEB-INF directory.
+   *  Remove the following two sos servlet mappings from the $TOMCAT_HOME/webapps/thredds/WEB-INF/web.xml file:
+     
+         ```xml
+         <servlet>
+            <servlet-name>sos</servlet-name>
+            <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
+            <load-on-startup>1</load-on-startup>
+         </servlet>
+         ```
 
-1. <a href="https://github.com/asascience-open/ncSOS/releases/download/RC9/ncSOS-RC9-SNAPSHOT.zip">Download ncSOS-RC9-SNAPSHOT.zip (RC9)</a>
-2. Extract `ncSOS-RC9-SNAPSHOT.zip` into a local directory
-3. Copy the `ncSOS-RC9-SNAPSHOT.jar` into your `$TOMCAT_HOME/webapps/thredds/WEB-INF/lib` directory.
-4. Add the following service definition to enable SOS in your THREDDS catalog XML files:
+         ```xml
+         <servlet-mapping>
+            <servlet-name>sos</servlet-name>
+            <url-pattern>/sos/*</url-pattern>
+         </servlet-mapping>
+        ```
+3. <a href="https://github.com/asascience-open/ncSOS/releases/download/v10/ncSOS-1.0.zip">Download ncSOS-1.0.zip (v1.0)</a>
+4. Extract `ncSOS-1.0.zip` into a local directory
+5. Copy the `ncSOS-1.0.jar` into your `$TOMCAT_HOME/webapps/thredds/WEB-INF/lib` directory.
+6. Add the following service definition to enable SOS in your THREDDS catalog XML files:
     ```xml
     <service name="sos" serviceType="SOS" base="/thredds/sos/" />
     ``` 
-
-5. Restart the web application server.
+7. Restart the web application server.
 
 Alternatively, you can download a THREDDS war file that is pre-setup with NcSOS (bypassing the above installation steps) <a href="https://github.com/downloads/asascience-open/ncSOS/thredds.war">here</a>.
 
@@ -260,4 +277,3 @@ All SWE output templates are wrapped in an [O&M 1.0 wrapper](https://code.google
 * Add kml output format
 * Add geojson output format
 * Support for HDF5/netCDF4 hierarchical data sets using groups
-
