@@ -28,19 +28,16 @@
 * Operation Metadata ```<sos:Capabilities><ows:OperationMetadata>```
 	* GetObservation ```<ows:Operation name="GetObservation">```
 		* Offering ```<ows:Parameter name="offering"><ows:AllowedValues><ows:Value>```
-			* Each offering for a station will have the following structure:
-```urn:ioos:station:<authority>:<station_name>```
+			* Each offering for a station will have the following structure: ```urn:ioos:station:<authority>:<station_name>```
 where ```<authority>``` is defined by the global attribute 'naming_authority' and station name is the name from the feature type
       * ObservedProperty ```<ows:Parameter name="observedProperty"><ows:AllowedValues><ows:Value>```
       		  - The 'standard_name' attribute for each of the feature type's data variables
 		* Procedure ```<ows:Parameter name="procedure"><ows:AllowedValues><ows:Value>```
-			* Each procedure for a station will have the following structure:
-```urn:ioos:station:<authority>:<station_name>```
+			* Each procedure for a station will have the following structure: ```urn:ioos:station:<authority>:<station_name>```
 where ```<authority>``` is defined by the global attribute 'naming_authority' and station name is the name from the feature type
 	* Describe Sensor ```<ows:OperationMetadata><ows:Operation name="DescribeSensor">```
 		* Procedure ```<ows:Parameter name="procedure"><ows:AllowedValues><ows:Value>```
-			* Each procedure for a station will have the following structure:
-```urn:ioos:station:<authority>:<station_name>```
+		* Each procedure for a station will have the following structure: ```urn:ioos:station:<authority>:<station_name>```
 where ```<authority>``` is defined by the global attribute 'naming_authority' and station name is the name from the feature type
 
 # GetObservation 
@@ -55,9 +52,9 @@ where ```<authority>``` is defined by the global attribute 'naming_authority' an
 			* Set from the 'featureType' global attribute
 	* Result  ```<om:result>```
 		* Stations ```<swe2:DataRecord><swe2:field name="stations">```
-			* StationID <swe2:field><swe2:DataRecord><swe2:field name="stationID"><swe2:Text><swe2:value>```
+			* StationID ```<swe2:field><swe2:DataRecord><swe2:field name="stationID"><swe2:Text><swe2:value>```
 				* The stationID is the URN of the station and will have the following structure:
-```urn:ioos:station:<authority>:<station_name>`` ` where  ```<authority>``` is defined by the global attribute 'naming_authority' and ```<station_name>``` is the name from the feature type
+```urn:ioos:station:<authority>:<station_name>``` where  ```<authority>``` is defined by the global attribute 'naming_authority' and ```<station_name>``` is the name from the feature type
 			* Sensors ```<swe2:field name="sensors"><swe2:DataRecord>```
 				* Sensor ```<swe2:field><swe2:DataRecord><swe2:field><swe2:Text><swe2:value>```
 					* An entry for each variable associated with the station. Sensor names have the following structure: ```urn:ioos:sensor:<authority>:<station>:<sensor_name>``` where  ```<authority>``` is defined by the global attribute 'naming_authority' and ```<station_name>``` is the name from the feature type and ```sensor_name``` is the name of the variable
@@ -137,9 +134,8 @@ where ```<authority>``` is defined by the global attribute 'naming_authority' an
 * Component List ```<sml:member><sml:System><sml:components><sml:ComponentList>```
 	* Identifier List ```<sml:System><sml:identification><sml:IdentifierList>```
 		* StationID ```<sml:identifier name="stationID"><sml:Term><sml:value>```
-		 - The stationID is the URN of the station and will have the following structure:
-```urn:ioos:station:<authority>:<station_name>```
-where ```<authority>``` is defined by the global attribute 'naming_authority' and station name is the name from the feature type
+		 - * The stationID is the URN of the station and will have the following structure:
+```urn:ioos:station:<authority>:<station_name>``` where  ```<authority>``` is defined by the global attribute 'naming_authority' and ```<station_name>``` is the name from the feature type
 		* ShortName ```<sml:identifier name="shortName"><sml:Term><sml:value>```
 		   * Set from the 'shortName' global attribute 
 		* LongName ```<sml:identifier name="longName"><sml:Term><sml:value>```
@@ -151,6 +147,7 @@ where ```<authority>``` is defined by the global attribute 'naming_authority' an
 			* Uses the 'standard_name' attribute on the variable to set the definiton to the URL of the corresponding IOOS vocabulary 
 		* Units ```<sml:output><swe:Quantity><swe:uom code>```
 			* Set from the 'units' attribute associated with the variable 
+
 # Describe Sensor Station
 * Description ```<sml:member><sml:System><gml:description>```
 	* Set from the global attribute 'description
@@ -158,8 +155,8 @@ where ```<authority>``` is defined by the global attribute 'naming_authority' an
 	* The network-all procedure name with the following structure ```urn:ioos:network:<authority>:all``` where ```<authority>``` is equal to the 'naming_authority' global attribute
 * Identifier List ```<sml:member><sml:System><sml:identification><sml:IdentifierList>```
 	* StationID ```<sml:identifier name="stationID"><sml:Term><sml:value>```
-		 - The stationID is the URN of the station and will have the following structure:
-```urn:ioos:station:<authority>:<station_name>```
+		* The stationID is the URN of the station and will have the following structure:
+```urn:ioos:station:<authority>:<station_name>``` where  ```<authority>``` is defined by the global attribute 'naming_authority' and ```<station_name>``` is the name from the feature type
 	* ShortName ```<sml:identifier name="shortName"><sml:Term><sml:value>```
 		* Set from the 'shortName' global attribute 
 	* LongName ```<sml:identifier name="longName"><sml:Term><sml:value>```
