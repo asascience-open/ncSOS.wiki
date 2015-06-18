@@ -12,7 +12,7 @@ _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS
 <a name="install"/>
 # Installation
 1. If you are upgrading to a new version of ncSOS then delete the current ncSOS version from the `$TOMCAT_HOME/webapps/thredds/WEB-INF/lib` directory.
-2. If you are upgrading from a version pre RC9 then
+2. If you are **upgrading from a version pre RC9** then
    *  Delete the sos-servlet.xml configuration file from the $TOMCAT_HOME/webapps/thredds/WEB-INF directory.
    *  Remove the following two sos servlet mappings from the $TOMCAT_HOME/webapps/thredds/WEB-INF/web.xml file:
      
