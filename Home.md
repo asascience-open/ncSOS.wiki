@@ -270,10 +270,11 @@ All SWE output templates are wrapped in an [O&M 1.0 wrapper](https://code.google
 * Add csv output format
   
 ## 2.0
-* 
+* Implement SOS 2.0 specification
+* add additional data output formats (CSV, geoJSON)
 
 ## Future 
 * Support for SOS, SWE, SensorML, and O&M 2.0
 * Add kml output format
-* Add geojson output format
 * Support for HDF5/netCDF4 hierarchical data sets using groups
+* coordinate with Unidata to integrate ncSOS into THREDDS development cycle
