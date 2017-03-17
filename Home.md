@@ -30,14 +30,14 @@ _You will need a working THREDDS installation of a least **4.3.16** to run NcSOS
             <url-pattern>/sos/*</url-pattern>
          </servlet-mapping>
         ```
-3. <a href="https://github.com/asascience-open/ncSOS/releases/download/v1.0/ncSOS-1.0.zip">Download ncSOS-1.0.zip (v1.0)</a>
-4. Extract `ncSOS-1.0.zip` into a local directory
-5. Copy the `ncSOS-1.0.jar` into your `$TOMCAT_HOME/webapps/thredds/WEB-INF/lib` directory.
-6. Add the following service definition to enable SOS in your THREDDS catalog XML files:
+3. <a href="https://github.com/asascience-open/ncSOS/releases"> Download ncSOS</a>
+4. Copy the ncSOS jar file into your `$TOMCAT_HOME/webapps/thredds/WEB-INF/lib` directory.
+5. Add the following service definition to enable SOS in your THREDDS catalog XML files:
     ```xml
     <service name="sos" serviceType="SOS" base="/thredds/sos/" />
     ``` 
-7. Restart the web application server.
+6. Restart the web application server.
+
 
 Alternatively, you can download a THREDDS war file that is pre-setup with NcSOS (bypassing the above installation steps) <a href="https://github.com/downloads/asascience-open/ncSOS/thredds.war">here</a>.
 
